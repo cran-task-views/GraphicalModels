@@ -47,6 +47,10 @@ categories):
     unweighted unipartite graph, a weighted unipartite graph, the
     projection of an unweighted bipartite graph, or the projection of
     a weighted bipartite graph.
+-   `r pkg("caugi")`: Tools for creating, querying, modifying, and
+    plotting causal graphs, including directed acyclic graphs (DAGs),
+    completed partially directed acyclic graphs (CPDAGs), and acyclic
+    directed mixed graphs (ADMGs).
 -   `r pkg("diagram")`: Visualises simple graphs (networks)
     based on a transition matrix, utilities to plot flow diagrams,
     visualising webs, electrical networks, \...
